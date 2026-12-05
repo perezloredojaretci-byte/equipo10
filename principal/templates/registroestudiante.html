@@ -1,0 +1,69 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>EstudiaYa</title>
+    <link rel="stylesheet" href="{% static 'EstudiaYa_web/registro.css' %}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Estudia Ya</h1>
+        <p>Sistema para mantener orden en las actividades escolares.</p>
+    </header>
+
+    <nav>
+        <a href="/Inicio/">Inicio</a>
+        <a href="/registro_estudiante/">Registro de Estudinte</a>
+        <a href="/Avisos/">Avisos</a>
+        <a href="/Contacto/">Contacto</a>
+    </nav>
+    </header>
+    <form action="{% url 'registro_estudiante' %}" method="POST">
+        {% csrf_token %}
+        <label>Nombre:</label>
+        <input type="text"name="nombre" placeholder="Tu nombre:">
+        <label>apellidoP</label>
+        <input type="apelldioP"name="apellidop" placeholder="Apellido Paterno:">
+        <label>apellidoM</label>
+        <input type="apellidoM"name="apellidom" placeholder="Apellido Materno:">
+        <label>Correo electrónico:</label>
+        <input type="email" name="correo" placeholder="Tu correo:">
+        <label>materia</label>
+        <input type="text" name="materia" placeholder="Materia:">
+        <label>maestro</label>
+        <input type="text" name="maestro" placeholder="Nombre del maestro:">
+        <label>numdelista</label>
+        <input type="number" name="numdelista" placeholder="Numero de lista:">
+        <p>¿En que semestre estas?</p>
+        <label><input type="radio" name="semestre" value="1">1</label>
+        <label><input type="radio" name="semestre" value="2">2</label>
+        <label><input type="radio" name="semestre" value="3">3</label>
+        <label><input type="radio" name="semestre" value="4">4</label>
+        <label><input type="radio" name="semestre" value="5">5</label>
+        <label><input type="radio" name="semestre" value="6">6</label>
+        <p>¿En que grupo estas?</p>
+        <label><input type="radio" name="grado" value="A">A</label>
+        <label><input type="radio" name="grado" value="B">B</label>
+        <label><input type="radio" name="grado" value="C">C</label>
+        <label><input type="radio" name="grado" value="D">D</label>
+        <label><input type="radio" name="grado" value="E">E</label>
+        <label><input type="radio" name="grado" value="F">F</label>
+        <p>Especialidad:</p>
+        <p>¿En que grupo estas?</p>
+        <label><input type="radio" name="especialidd" value="Contabilidad">Contabilidad</label>
+        <label><input type="radio" name="especialidad" value="Construccion">Construccion</label>
+        <label><input type="radio" name="especialidad" value="Programacion">Programacion</label>
+        <label><input type="radio" name="especialidad" value="Secretariado">Secretariado</label>
+        <label><input type="radio" name="especialidad" value="Soporte">Soporte</label>
+        <button type="submit">Enviar respuestas</button>
+    </form>
+</div>
+ <footer>
+        <p>Estudia Ya - Organiza tus actividades escolares</p>
+    </footer>
+
+</body>
+</html>

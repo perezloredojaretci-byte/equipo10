@@ -21,4 +21,6 @@ from principal import views
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', views.inicio),
+     path('registro_estudiante/',views.registro_estudiante, name='registro_estudiante'),
+
 ]
