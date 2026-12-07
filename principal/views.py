@@ -23,7 +23,7 @@ def registro_estudiante(request):
         print('Materia:', materia)
         print('Maestro:', maestro)
         print('Numero de lista:', numdelista)
-        print('Semestre:', semestre)
+        print('semestre:', semestre)
         print('Grupo:', grado)
         print('Especialidad:', especialidad)
 
